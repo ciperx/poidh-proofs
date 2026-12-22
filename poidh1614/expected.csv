@@ -1,0 +1,6 @@
+ref,decision,reason
+TSK-A,duplicate,registry status=sukses
+TSK-C,new,not in registry
+TSK-C,already_seen,repeat in today's batch
+TSK-D,duplicate,registry status=DITOLAK
+TSK-E,new,not in registry
